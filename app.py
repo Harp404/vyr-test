@@ -11,8 +11,6 @@ def summarize(text):
 # touched by a real push
 
 # second push
-sdfbdf
-# thirddvzdf
-ghnryf
+# third
 
 # with events on
