@@ -7,3 +7,5 @@ def summarize(text):
         model="gpt-3.5-turbo",
         messages=[{"role": "user", "content": text}],
     )
+
+# touched by a real push
