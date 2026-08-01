@@ -1,9 +1,9 @@
-import openai
+from openai import OpenAI
 
-openai.api_key = "sk-test"
+client = OpenAI(api_key="sk-test")
 
 def summarize(text):
-    return openai.ChatCompletion.create(
+    return client.chat.completions.create(
         model="gpt-3.5-turbo",
         messages=[{"role": "user", "content": text}],
     )
